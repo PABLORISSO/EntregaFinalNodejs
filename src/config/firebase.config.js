@@ -2,7 +2,7 @@ import { initializeApp } from "firebase/app";
 import { getFirestore } from "firebase/firestore/lite";
 
 const firebaseConfig = {
-  apiKey: "TU_API_KEY",
+  apiKey: "AIzaSyDfpXMim8nkJz5GOHa3mOpEKt4A2Tkilr8",
   authDomain: "entrega-final-nodejs-304d0.firebaseapp.com",
   projectId: "entrega-final-nodejs-304d0",
   storageBucket: "entrega-final-nodejs-304d0.firebasestorage.app",
@@ -11,7 +11,6 @@ const firebaseConfig = {
 };
 
 const app = initializeApp(firebaseConfig);
-
 const db = getFirestore(app);
 
 export { db };
